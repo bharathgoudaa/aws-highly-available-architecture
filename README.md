@@ -36,15 +36,3 @@ graph TD
         EC2_2 -.->|Outbound Updates| NAT
         NAT --> IGW
     end
-    
-    style User fill:#f9f,stroke:#333,stroke-width:2px
-    style ALB fill:#ff9900,stroke:#333,stroke-width:2px
-    style EC2_1 fill:#ff9900,stroke:#333,stroke-width:2px
-    style EC2_2 fill:#ff9900,stroke:#333,stroke-width:2px
-    style NAT fill:#3b48cc,stroke:#333,stroke-width:2px,color:#fff
-    style IGW fill:#3b48cc,stroke:#333,stroke-width:2px,color:#fff
-
-## 📸 Proof of Success
-Here is the live web page served by the Auto Scaling EC2 instances through the Application Load Balancer:
-
-![Success Page](Success.png)
