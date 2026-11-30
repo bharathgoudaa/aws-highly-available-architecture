@@ -43,3 +43,8 @@ graph TD
     style EC2_2 fill:#ff9900,stroke:#333,stroke-width:2px
     style NAT fill:#3b48cc,stroke:#333,stroke-width:2px,color:#fff
     style IGW fill:#3b48cc,stroke:#333,stroke-width:2px,color:#fff
+
+## 📸 Proof of Success
+Here is the live web page served by the Auto Scaling EC2 instances through the Application Load Balancer:
+
+![Success Page](Success.png)
